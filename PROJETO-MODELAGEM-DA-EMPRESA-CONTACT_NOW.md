@@ -79,7 +79,7 @@ A tabela dim_cliente armazena as informações detalhadas sobre os clientes.
 
 * **DataNascimento:** Data de nascimento do cliente, útil para segmentações de marketing.  
 
-* **Sexo, Endereco, Estado, Cidade, Telefone, Email: **Detalhes de contato e localização.  
+* **Sexo, Endereco, Estado, Cidade, Telefone, Email:** Detalhes de contato e localização.  
 
 * **Ativo (CHAR(1)):** Indica se o cliente está ativo (S) ou inativo (N).  
 
@@ -139,7 +139,7 @@ Esta tabela armazena as informações sobre os canais de atendimento utilizados.
 
  
 
-**Justificativa e Otimizações:  **
+**Justificativa e Otimizações:**  
 
 
 * **Índice em CanalID:** Otimiza consultas que envolvem análise por canal de atendimento.  
@@ -163,7 +163,7 @@ A tabela dim_categoria_atendimento categoriza os tipos de atendimentos prestados
 
  
 
-**Justificativa e Otimizações: ** 
+**Justificativa e Otimizações:**  
 
 * **Índice em CategoriaID:** Garantia de rapidez nas consultas de análise por categoria.  
 
@@ -178,16 +178,16 @@ A tabela dim_categoria_atendimento categoriza os tipos de atendimentos prestados
 
 Essa tabela contém dados relacionados ao tempo dos atendimentos.  
 
-* **TempoID (PK):**Identificador único do tempo.  
+* **TempoID (PK):** Identificador único do tempo.  
 
 * **Data:** Data do atendimento.  
 
 * **Dia, Mes, Ano:** Desagregações de tempo que facilitam consultas temporais.  
 
-* **Trimestre, Semestre:**Colunas úteis para relatórios de acompanhamento.  
+* **Trimestre, Semestre:** Colunas úteis para relatórios de acompanhamento.  
 
  
-**Justificativa e Otimizações:  **
+**Justificativa e Otimizações:**  
 
 * **Índice em TempoID e Data:** Necessário para otimizar consultas temporais, como análises semanais, mensais ou anuais.  
 
