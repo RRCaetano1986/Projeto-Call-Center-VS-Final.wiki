@@ -12,8 +12,7 @@ O MER criado para o banco de dados da empresa Contact_Now segue um padrão de mo
 
 A modelagem Star Schema consiste em uma tabela fato centralizada que captura os eventos de negócios (neste caso, atendimentos de um call center), enquanto as tabelas de dimensões fornecem o contexto descritivo para esses eventos. Essa abordagem facilita a criação de relatórios gerenciais e consultas analíticas de forma eficiente. 
 
-![MER - ProjetoCallcenter()](https://github.com/user-attachments/assets/bae4df24-74f6-4a52-8384-7667ca992a2d)
-
+![MER - ProjetoCallcenter()](https://github.com/user-attachments/assets/57dc4ddd-16c1-4687-b9c9-bed04696b9e5)
 
 Abaixo estão descritas as tabelas e a justificativa para cada campo, bem como as otimizações realizadas. 
 
